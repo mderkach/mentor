@@ -88,7 +88,7 @@
 ### 🔵 Middle
 
 - [1.3.1 Нативные UI-паттерны HTML: dialog, details, summary, popover, inert](./30-middle/1.3.1-Современный-HTML-dialog-details-summary.md)
-- [1.3.2 Формы в продакшене: UX, accessibility, native validation patterns](./30-middle/1.3.2-Web-Components-template-slot-shadow-dom.md)
+- [1.3.2 Формы в продакшене: UX, accessibility, native validation patterns](./30-middle/1.3.2-Формы-в-продакшене.md)
 - [1.3.3 Семантика больших страниц и информационная архитектура](./30-middle/1.3.3-Семантика-больших-страниц-и-IA.md)
 - [1.3.4 Стратегия загрузки скриптов: async, defer, module, nomodule](./30-middle/1.3.4-Стратегия-загрузки-скриптов-async-defer-module.md)
 - [1.3.5 Resource Hints и приоритеты загрузки](./30-middle/1.3.5-Resource-Hints-и-приоритеты-загрузки.md)
@@ -96,6 +96,7 @@
 - [1.3.7 HTML-решения для LCP/CLS](./30-middle/1.3.7-Core-Web-Vitals-в-HTML-практике.md)
 - [1.3.8 Интернационализация в HTML: lang, dir, hreflang, bdi, bdo](./30-middle/1.3.8-Интернационализация-в-HTML-lang-dir-hreflang-bdi-bdo.md)
 - [1.3.9 Progressive Enhancement, app shells и no-JS fallback](./30-middle/1.3.9-Progressive-Enhancement-и-no-JS-fallback.md)
+- [1.3.10 Графика в HTML: SVG, Canvas, image maps](./30-middle/1.3.10-Графика-в-HTML-svg-canvas-image-maps.md)
 
 ### 🟣 Senior / Senior+
 
