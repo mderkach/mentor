@@ -98,6 +98,7 @@ UI-фреймворк нужен не ради удобного синтакси
 ### 🔵 Middle
 
 - [6.5 Композиция компонентов и архитектурные паттерны](./30-middle/core/6.5-композиция-компонентов-и-архитектурные-паттерны.md)
+- [6.5.1 Storybook и компонентная разработка](./30-middle/core/6.5.1-storybook-и-компонентная-разработка.md)
 - [6.6 Server state и загрузка данных](./30-middle/core/6.6-server-state-и-data-fetching.md)
 - [6.7 Модели управления состоянием](./30-middle/core/6.7-модели-управления-состоянием.md)
 
@@ -159,7 +160,8 @@ Vue в матрице 2026 явно не идёт основным маршру�
 
 ## Вне раздела
 
-- Storybook, interaction tests и visual regression — [9.2 Storybook, visual regression и interaction tests](../09-тестирование/40-senior/9.2-storybook-visual-regression-и-interaction-tests.md).
+- Storybook как UI-инструмент разработки компонентов разбирается здесь в [6.5.1](./30-middle/core/6.5.1-storybook-и-компонентная-разработка.md).
+- Тестовая сторона Storybook — interaction tests, visual regression, Chromatic — в [9.2 Storybook, visual regression и interaction tests](../09-тестирование/40-senior/9.2-storybook-visual-regression-и-interaction-tests.md).
 
 ## ✅ Ожидания по уровням
 
