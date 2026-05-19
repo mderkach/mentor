@@ -34,9 +34,9 @@
 
 | Раздел | Зачем заглядывать |
 |---|---|
-| [08 Static analysis](../08-static-analysis/README.md) | линтеры, форматтеры, hooks и typed linting — это часть твоей CI-цепочки. |
+| [08 Static analysis](../08-static-analysis/README.md) | линтеры, форматтеры, hooks и линтинг с учётом типов — это часть твоей CI-цепочки. |
 | [09 Тестирование](../09-тестирование/README.md) | тесты живут в pipeline вместе с lint и build; стратегия тестов — часть инфраструктурной. |
-| [11 Безопасность](../11-безопасность/README.md) | dependency policy, SRI, supply chain — это инфра-история, не только security. |
+| [11 Безопасность](../11-безопасность/README.md) | политика зависимостей, SRI, цепочка поставок зависимостей — это инфраструктурная история, не только безопасность. |
 | [13 Performance](../13-performance/README.md) | bundle budget, code splitting и source maps — половина перформанса делается на сборке. |
 
 ---

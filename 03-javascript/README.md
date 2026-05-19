@@ -85,7 +85,7 @@ JavaScript здесь изучается не как набор конструк
 
 - [3.17 Алгоритмы и структуры данных для прикладного JavaScript](./40-senior/3.17-алгоритмы-и-структуры-данных-для-прикладного-javascript.md)
 - [3.18 Прикладные паттерны выполнения кода: memoization, debounce, throttle, pub/sub и FSM](./40-senior/3.18-runtime-паттерны-memoization-debounce-throttle-pub-sub-и-fsm.md)
-- [3.19 Правила качества JavaScript-кода и границы ответственности](./40-senior/3.19-javascript-quality-bar-code-conventions-и-архитектурные-границы.md)
+- [3.19 Правила качества JavaScript-кода и границы ответственности](./40-senior/3.19-javascript-планка-качества-соглашения-и-архитектурные-границы.md)
 - [3.20 Proxy, Reflect и границы метапрограммирования](./40-senior/3.20-proxy-reflect-и-границы-metaprogramming.md)
 - [3.21 Продвинутое планирование задач: priorities, yielding и rendering budgets](./40-senior/3.21-advanced-scheduling-priorities-yielding-и-rendering-budgets.md)
 - [3.22 WeakRef, FinalizationRegistry и паттерны, чувствительные к сборке мусора](./40-senior/3.22-weakref-finalizationregistry-и-gc-sensitive-patterns.md)

@@ -72,7 +72,7 @@ TypeScript — это надстройка над JavaScript со статиче
 | `tsconfig`, алиасы, `module resolution`, `project references`, сборка | Как TypeScript встраивается в проект и пайплайн сборки | [7. Infrastructure](../07-infrastructure/README.md) |
 | Проверка входных данных и работа с внешними интеграциями | Где одной типизации уже недостаточно, нужен runtime-валидатор | [6. UI Frameworks](../06-ui-frameworks/README.md), [10. Архитектура](../10-архитектура/README.md) |
 | Типы на границах пакетов, библиотек, monorepo и микрофронтендов | Как договариваться о типах между частями большой системы | [10. Архитектура](../10-архитектура/README.md), [7. Infrastructure](../07-infrastructure/README.md) |
-| ESLint, typed linting, правила качества TypeScript-кода | Как удерживать типовой стандарт командой, а не вручную | [8. Static Analysis](../08-static-analysis/README.md) |
+| ESLint, линтинг с учётом типов, правила качества TypeScript-кода | Как удерживать типовой стандарт командой, а не вручную | [8. Static Analysis](../08-static-analysis/README.md) |
 
 ---
 

@@ -69,7 +69,7 @@
 - [4.10 Workers, service worker и offline-стратегии на масштабе приложения](./40-senior/4.10-workers-service-worker-и-offline-стратегии-на-масштабе-приложения.md)
 - [4.11 Scheduling, rendering budgets и приоритизация задач](./40-senior/4.11-scheduling-rendering-budgets-и-приоритизация-задач.md)
 - [4.12 Системный дебаг деградации UI](./40-senior/4.12-системный-дебаг-деградации-ui.md)
-- [4.13 Правила работы с браузерными API в большом приложении](./40-senior/4.13-browser-api-governance-и-platform-policy.md)
+- [4.13 Правила работы с браузерными API в большом приложении](./40-senior/4.13-правила-работы-с-browser-api-и-политики-платформы.md)
 
 ## ✅ Ожидания по уровням
 
