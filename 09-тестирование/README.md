@@ -50,7 +50,7 @@
 | CI pipelines, кэш, preview environments | Как тесты живут в CI — здесь, в 9.13 | Сам CI: [7.8 preview environments, cache и release flow](../07-infrastructure/30-middle/core/7.8-preview-environments-cache-и-release-flow.md), [7.10 стратегия поставки](../07-infrastructure/40-senior/delivery/7.10-rollback-feature-flags-canary-и-контейнеры.md) |
 | Accessibility assertions, ARIA-state в тестах | Часть RTL-тестов проверяет aria-атрибуты | Полный маршрут — в [12. Доступность](../12-доступность/README.md) |
 | Lighthouse CI, Web Vitals тесты | Упоминаются в 9.13 как часть post-merge стадии | [13. Performance](../13-performance/README.md) |
-| Quality bar, governance, team rules | В 9.9 и 9.13 — как командный документ | Общий governance: [7.11 стандарты команды](../07-infrastructure/40-senior/team-rules/7.11-стандарты-команды-и-обязательные-проверки.md) |
+| Планка качества и правила команды | В 9.9 и 9.13 — как командный документ | Общие правила команды: [7.11 стандарты команды](../07-infrastructure/40-senior/team-rules/7.11-стандарты-команды-и-обязательные-проверки.md) |
 
 ---
 
@@ -85,7 +85,7 @@
 
 - [9.7 Интеграционные тесты и MSW](./30-middle/9.7-интеграционные-тесты-и-msw.md)
 - [9.8 Компонентные тесты, fixtures и test data builders](./30-middle/9.8-компонентные-тесты-fixtures-и-test-data-builders.md)
-- [9.9 Coverage, testing hooks и quality bar](./30-middle/9.9-coverage-testing-hooks-и-quality-bar.md)
+- [9.9 Покрытие, проверки в тестах и планка качества](./30-middle/9.9-покрытие-проверки-в-тестах-и-планка-качества.md)
 - [9.10 Flaky-тесты и детерминизм](./30-middle/9.10-flaky-тесты-и-детерминизм.md)
 
 ### 🔵 Senior
@@ -103,7 +103,7 @@
 |---|---|
 | Стажёр | Объяснять, зачем нужны тесты, чем unit отличается от integration и e2e. Читать AAA-структуру теста. Понимать, что хороший тест проверяет поведение, а не реализацию. |
 | Junior | Самостоятельно настраивать Vitest и RTL в проекте, писать unit и базовые компонентные тесты, выбирать matcher под намерение, мокать сетевую границу через `vi.spyOn`, управлять временем через fake timers без зависаний. |
-| Middle | Писать интеграционные тесты с MSW по сценариям success/error/empty/slow, организовывать тестовые данные через factories, тестировать кастомные хуки через `renderHook`, видеть и устранять источники флака, формулировать командный quality bar. |
+| Middle | Писать интеграционные тесты с MSW по сценариям success/error/empty/slow, организовывать тестовые данные через factories, тестировать кастомные хуки через `renderHook`, видеть и устранять источники флака, формулировать командную планку качества. |
 | Senior | Проектировать e2e-стратегию для проекта: что и где запускать, как балансировать workers/shards/retries, читать trace для post-mortem. Раскладывать пирамиду по pre-merge / post-merge / nightly. Понимать роль contract tests и schema validation в защите фронт-бэк связки. |
 
 ---
