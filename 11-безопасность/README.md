@@ -41,10 +41,10 @@
 |---|---|---|
 | XSS, CSRF, CORS, postMessage, OAuth, prototype pollution | Полный маршрут intern → senior внутри `11-безопасность` | Внутри раздела |
 | HTML-семантика безопасных вставок, security в HTML-шаблонах | Глубокая HTML-сторона CSP/TT/iframes — на senior HTML | [1.4.2 XSS в HTML](../01-html/40-senior/1.4.2-XSS-в-HTML-шаблонах-и-пользовательском-контенте.md), [1.4.3 CSP в HTML](../01-html/40-senior/1.4.3-CSP-практика-для-фронтенда.md), [1.4.4 Безопасное встраивание](../01-html/40-senior/1.4.4-Безопасное-встраивание-сторонних-ресурсов-и-изоляция.md), [1.4.5 Trusted Types](../01-html/40-senior/1.4.5-Trusted-Types-и-контроль-DOM-sinks.md) |
-| HTTP-заголовки, security middleware | Какие заголовки и зачем — здесь | Откуда они подаются: [7.6 production-сборка](../07-infrastructure/30-middle/core/7.6-production-сборка-bundle-сайз-и-source-maps.md), [7.11 стандарты команды](../07-infrastructure/40-senior/team-rules/7.11-стандарты-команды-и-обязательные-проверки.md) |
-| Линты на безопасные паттерны | Какие правила имеют смысл | [8.2 ESLint](../08-static-analysis/20-junior/8.2-eslint.md) |
+| HTTP-заголовки, security middleware | Какие заголовки и зачем — здесь | Откуда они подаются: [7.6 production-сборка](../07-infrastructure/30-middle/core/7.6-code-splitting-source-maps-и-диагностика-сборки.md), [7.11 стандарты команды](../07-infrastructure/40-senior/team-rules/7.11-стандарты-команды-и-обязательные-проверки.md) |
+| Линты на безопасные паттерны | Какие правила имеют смысл | [8.2 ESLint](../08-static-analysis/20-junior/8.2-eslint-typescript-eslint-stylelint-и-flat-config.md) |
 | Защита OAuth-потоков на фронте | Поток, PKCE, state, redirect — здесь | Серверная сторона OAuth/OIDC, JWT-верификация — выходит из scope |
-| Зависимости и lockfile | Цепочка поставок, SRI, audit | [7.7 pnpm workspaces](../07-infrastructure/30-middle/core/7.7-pnpm-workspaces-и-внутренние-пакеты.md), [7.8 CI и release flow](../07-infrastructure/30-middle/core/7.8-preview-environments-cache-и-release-flow.md) |
+| Зависимости и lockfile | Цепочка поставок, SRI, audit | [7.7 pnpm workspaces](../07-infrastructure/30-middle/core/7.7-workspaces-границы-monorepo-и-dependency-graph.md), [7.8 CI и release flow](../07-infrastructure/30-middle/core/7.8-preview-environments-cache-и-release-flow.md) |
 | BFF, границы доверия | OAuth/BFF паттерн упомянут | Архитектурная сторона: [10.7 BFF и DTO mapping](../10-архитектура/30-middle/10.7-bff-и-dto-mapping.md) |
 
 ---
