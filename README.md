@@ -111,7 +111,7 @@ flowchart TD
 | [JavaScript](./03-javascript/README.md) | ✅ Готов | ✅ Готовы | ⚪ В подготовке | 🟡 Частично готовы |
 | [DOM и Browser](./04-dom-и-browser/README.md) | ✅ Готов | ✅ Готовы | ⚪ В подготовке | 🟡 Частично готовы |
 | [TypeScript](./05-typescript/README.md) | ✅ Готов | ✅ Готовы | ⚪ В подготовке | 🟡 Частично готовы |
-| [UI Frameworks](./06-ui-frameworks/README.md) | 🟡 Частично готов | 🟡 Частично готовы | ⚪ В подготовке | 🟡 Частично готовы |
+| [UI Frameworks](./06-ui-frameworks/README.md) | ✅ Готов | ✅ Готовы | ⚪ В подготовке | 🟡 Частично готовы |
 | [Infrastructure](./07-infrastructure/README.md) | ✅ Готов | ✅ Готовы | ⚪ В подготовке | 🟡 Частично готовы |
 | [Static Analysis](./08-static-analysis/README.md) | ✅ Готов | ✅ Готовы | ⚪ В подготовке | 🟡 Частично готовы |
 | [Тестирование](./09-тестирование/README.md) | ✅ Готов | ✅ Готовы | ⚪ В подготовке | 🟡 Частично готовы |
