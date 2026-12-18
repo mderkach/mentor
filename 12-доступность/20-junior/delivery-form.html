@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Доставка зимней куртки</title>
+    <style>
+      body {
+        max-width: 30rem;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        font: 1rem/1.5 system-ui, sans-serif;
+        color: #19253b;
+        background: white;
+      }
+      h1 { font-size: 1.6rem; }
+      label, small { display: block; }
+      input, button { font: inherit; }
+      input[required] {
+        box-sizing: border-box;
+        width: 100%;
+        padding: .4rem;
+        margin: .4rem 0;
+        border: 1px solid #526178;
+      }
+      fieldset { margin: 1.25rem 0; }
+      fieldset label { padding: .25rem; }
+      button { padding: .5rem 1rem; }
+      :focus-visible {
+        outline: 3px solid #0047ab;
+        outline-offset: 3px;
+      }
+      input[aria-invalid="true"] { border-color: #a01326; }
+      .error { display: block; color: #a01326; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Доставка зимней куртки</h1>
+      <p>Заполни все поля. Это учебная форма, заказ никуда не отправится.</p>
+
+      <form novalidate>
+        <p>
+          <label for="recipient">Имя получателя</label>
+          <input id="recipient" name="recipient" autocomplete="given-name" required>
+          <span class="error" id="recipient-error"></span>
+        </p>
+        <p>
+          <label for="email">Электронная почта</label>
+          <input id="email" name="email" type="email" autocomplete="email"
+                 required aria-describedby="email-hint">
+          <small id="email-hint">Сюда пришлём чек.</small>
+          <span class="error" id="email-error"></span>
+        </p>
+        <fieldset>
+          <legend>Способ доставки</legend>
+          <label><input type="radio" name="delivery" value="courier" checked> Курьером</label>
+          <label><input type="radio" name="delivery" value="pickup"> Самовывоз</label>
+        </fieldset>
+        <button type="submit">Проверить заказ</button>
+        <p role="status"></p>
+      </form>
+    </main>
+
+    <script>
+      const form = document.querySelector('form');
+      const fields = form.querySelectorAll('input[required]');
+      const statusMessage = form.querySelector('[role="status"]');
+
+      function getError(field) {
+        if (!field.value.trim()) {
+          return field.id === 'recipient' ? 'Введи имя получателя.' : 'Введи почту для чека.';
+        }
+        if (field.validity.typeMismatch) {
+          return 'Проверь адрес. Например, misha@example.com.';
+        }
+        return '';
+      }
+
+      function showError(field, message) {
+        const error = document.getElementById(field.id + '-error');
+        const hint = document.getElementById(field.id + '-hint');
+        error.textContent = message;
+
+        if (message) {
+          field.setAttribute('aria-invalid', 'true');
+          field.setAttribute('aria-describedby', hint ? hint.id + ' ' + error.id : error.id);
+        } else {
+          field.removeAttribute('aria-invalid');
+          if (hint) field.setAttribute('aria-describedby', hint.id);
+          else field.removeAttribute('aria-describedby');
+        }
+      }
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        statusMessage.textContent = '';
+        let firstInvalid = null;
+
+        for (const field of fields) {
+          const message = getError(field);
+          showError(field, message);
+          if (message && !firstInvalid) firstInvalid = field;
+        }
+
+        if (firstInvalid) {
+          firstInvalid.focus();
+          return;
+        }
+        statusMessage.textContent = 'Данные проверены. Заказ не отправлен.';
+      });
+
+      form.addEventListener('input', (event) => {
+        statusMessage.textContent = '';
+        const field = event.target;
+        if (field.hasAttribute('aria-invalid')) {
+          showError(field, getError(field));
+        }
+      });
+    </script>
+  </body>
+</html>
