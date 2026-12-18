@@ -47,6 +47,7 @@
 - [10.3 FSD: слои, слайсы, сегменты и Public API](./30-middle/10.3-fsd-слои-слайсы-сегменты-и-public-api.md)
 - [10.4 UI-границы: shared, dumb components, compound components и hooks](./30-middle/10.4-ui-границы-shared-dumb-components-compound-components-и-hooks.md)
 - [10.5 Clean Architecture во frontend](./30-middle/10.5-clean-architecture-во-frontend.md)
+- [10.5.1 GRASP и распределение ответственности](./30-middle/10.5.1-grasp-и-распределение-ответственности.md)
 - [10.6 Flux и паттерны потока данных](./30-middle/10.6-flux-и-паттерны-потока-данных.md)
 - [10.7 BFF и DTO mapping](./30-middle/10.7-bff-и-dto-mapping.md)
 

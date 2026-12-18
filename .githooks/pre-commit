@@ -1,14 +1,14 @@
 #!/bin/sh
-
 set -eu
 
-REPO_ROOT="$(git rev-parse --show-toplevel)"
-cd "$REPO_ROOT"
-
-if ! command -v python3 >/dev/null 2>&1; then
-  echo "pre-commit: нужен python3 для проверки lesson metadata" >&2
-  exit 1
+cd "$(git rev-parse --show-toplevel)"
+if git diff --cached --quiet; then
+  # Ручной вызов без подготовленных изменений проверяет рабочую копию.
+  exec python3 scripts/lesson_frontmatter.py check
 fi
 
-echo "pre-commit: validating lesson metadata"
-python3 scripts/lesson_frontmatter.py validate
+# Частично добавленные файлы проверяем в том виде, в каком они попадут в коммит.
+snapshot="$(mktemp -d "${TMPDIR:-/tmp}/mentoring-index.XXXXXXXX")"
+trap 'rm -rf "$snapshot"' EXIT
+git checkout-index --all --prefix="$snapshot/"
+python3 "$snapshot/scripts/lesson_frontmatter.py" check
